@@ -8,7 +8,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage title="Privacy Policy" updated="November 30, 2026">
       <p>
-        This policy explains how {site.legalName} (Commercial License No. {site.licenseNumber}, {site.address}) (&ldquo;we&rdquo;,
+        This policy explains how {site.legalName} (Commercial License No. {site.licenseNumber}, {site.address.join(", ")}) (&ldquo;we&rdquo;,
         &ldquo;us&rdquo;) handles information when you visit{" "}
         {site.url.replace("https://", "")} (the &ldquo;Site&rdquo;). Short
         version: we collect as little as possible.
@@ -89,7 +89,7 @@ export default function PrivacyPage() {
         <a href={`mailto:${site.email}`}>{site.email}</a>.
       </p>
       <p>
-        {site.legalName} · Commercial License No. {site.licenseNumber} · {site.address}
+        {site.legalName} · Commercial License No. {site.licenseNumber} · {site.address.join(", ")}
       </p>
     </LegalPage>
   );

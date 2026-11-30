@@ -2,7 +2,11 @@ export const site = {
   name: "Vezures",
   legalName: "VZ TECHNOLOGIES L.L.C",
   licenseNumber: "1370937",
-  address: "The Exchange Tower, Office G06-505, Business Bay, Dubai, United Arab Emirates",
+  address: [
+    "The Exchange Tower, Office G06-505",
+    "Business Bay, Dubai",
+    "United Arab Emirates",
+  ],
   url: "https://vezures.xyz",
   email: "contact@vezures.xyz",
   phone: "+971 56 804 5598",

@@ -11,7 +11,9 @@ export function SiteFooter() {
             Commercial License No.{" "}
             <span className="font-mono text-foreground/80">{site.licenseNumber}</span>
           </p>
-          <p>{site.address}</p>
+          {site.address.map((line) => (
+            <p key={line}>{line}</p>
+          ))}
           <p className="pt-1.5">
             <a href={`mailto:${site.email}`} className="hover:text-foreground">
               {site.email}

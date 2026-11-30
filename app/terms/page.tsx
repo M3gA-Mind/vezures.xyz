@@ -9,7 +9,7 @@ export default function TermsPage() {
     <LegalPage title="Terms & Conditions" updated="November 30, 2026">
       <p>
         These terms govern your use of {site.url.replace("https://", "")} (the
-        &ldquo;Site&rdquo;), operated by {site.legalName} (Commercial License No. {site.licenseNumber}, {site.address}) (&ldquo;we&rdquo;,
+        &ldquo;Site&rdquo;), operated by {site.legalName} (Commercial License No. {site.licenseNumber}, {site.address.join(", ")}) (&ldquo;we&rdquo;,
         &ldquo;us&rdquo;). By using the Site you agree to these terms. If you
         don&apos;t agree, please don&apos;t use it.
       </p>
@@ -82,7 +82,7 @@ export default function TermsPage() {
         <a href={`mailto:${site.email}`}>{site.email}</a>.
       </p>
       <p>
-        {site.legalName} · Commercial License No. {site.licenseNumber} · {site.address}
+        {site.legalName} · Commercial License No. {site.licenseNumber} · {site.address.join(", ")}
       </p>
     </LegalPage>
   );
