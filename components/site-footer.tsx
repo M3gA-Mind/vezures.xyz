@@ -12,6 +12,15 @@ export function SiteFooter() {
             <span className="font-mono text-foreground/80">{site.licenseNumber}</span>
           </p>
           <p>{site.address}</p>
+          <p className="pt-1.5">
+            <a href={`mailto:${site.email}`} className="hover:text-foreground">
+              {site.email}
+            </a>
+            {" · "}
+            <a href={`tel:${site.phone.replace(/\s/g, "")}`} className="hover:text-foreground">
+              {site.phone}
+            </a>
+          </p>
         </address>
         <nav className="flex gap-5 sm:pt-0.5">
           <Link href="/terms/" className="hover:text-foreground">

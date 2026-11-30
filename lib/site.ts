@@ -5,6 +5,7 @@ export const site = {
   address: "Office C1802-70, Business Bay, Dubai, UAE",
   url: "https://vezures.xyz",
   email: "contact@vezures.xyz",
+  phone: "+971 56 804 5598",
   github: "https://github.com/vezuresdotxyz",
   tagline: "Building cool stuff since 2015. Stablecoin and lending maxis.",
   projects: [
