@@ -4,9 +4,13 @@ import { site } from "@/lib/site";
 export function SiteFooter() {
   return (
     <footer className="flex flex-col gap-3 border-t py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-      <p>
-        © {new Date().getFullYear()} {site.legalName} · Commercial License No. {site.licenseNumber} · {site.address}
-      </p>
+      <div className="space-y-1">
+        <p>
+          © {new Date().getFullYear()} {site.legalName} · Commercial License No.{" "}
+          {site.licenseNumber}
+        </p>
+        <p>{site.address}</p>
+      </div>
       <nav className="flex gap-4">
         <Link href="/terms/" className="hover:text-foreground">
           Terms
