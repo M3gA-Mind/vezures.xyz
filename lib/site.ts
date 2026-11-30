@@ -1,9 +1,15 @@
 export const site = {
   name: "Vezures",
   legalName: "VZ TECHNOLOGIES L.L.C",
-  duns: "1370937",
+  licenseNumber: "1370937",
+  address: [
+    "The Exchange Tower, Office G06-505",
+    "Business Bay, Dubai",
+    "United Arab Emirates",
+  ],
   url: "https://vezures.xyz",
   email: "contact@vezures.xyz",
+  phone: "+971 56 804 5598",
   github: "https://github.com/vezuresdotxyz",
   tagline: "Building cool stuff since 2015. Stablecoin and lending maxis.",
   projects: [
