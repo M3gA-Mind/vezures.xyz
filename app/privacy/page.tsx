@@ -6,9 +6,9 @@ export const metadata: Metadata = { title: "Privacy Policy" };
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" updated="October 6, 2026">
+    <LegalPage title="Privacy Policy" updated="November 30, 2026">
       <p>
-        This policy explains how {site.legalName} (DUNS {site.duns}) (&ldquo;we&rdquo;,
+        This policy explains how {site.legalName} (Commercial License No. {site.licenseNumber}, {site.address}) (&ldquo;we&rdquo;,
         &ldquo;us&rdquo;) handles information when you visit{" "}
         {site.url.replace("https://", "")} (the &ldquo;Site&rdquo;). Short
         version: we collect as little as possible.
@@ -89,7 +89,7 @@ export default function PrivacyPage() {
         <a href={`mailto:${site.email}`}>{site.email}</a>.
       </p>
       <p>
-        {site.legalName} · DUNS {site.duns}
+        {site.legalName} · Commercial License No. {site.licenseNumber} · {site.address}
       </p>
     </LegalPage>
   );

@@ -5,7 +5,7 @@ export function SiteFooter() {
   return (
     <footer className="flex flex-col gap-3 border-t py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
       <p>
-        © {new Date().getFullYear()} {site.legalName} · DUNS {site.duns}
+        © {new Date().getFullYear()} {site.legalName} · Commercial License No. {site.licenseNumber} · {site.address}
       </p>
       <nav className="flex gap-4">
         <Link href="/terms/" className="hover:text-foreground">

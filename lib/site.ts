@@ -1,7 +1,8 @@
 export const site = {
   name: "Vezures",
   legalName: "VZ TECHNOLOGIES L.L.C",
-  duns: "1370937",
+  licenseNumber: "1370937",
+  address: "Office C1802-70, Business Bay, Dubai, UAE",
   url: "https://vezures.xyz",
   email: "contact@vezures.xyz",
   github: "https://github.com/vezuresdotxyz",
